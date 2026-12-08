@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title description">
+  <title id="title">GHIC project pathway illustration</title>
+  <desc id="description">An editorial diagram showing renewable electricity feeding a green hydrogen system, with possible agricultural and medical oxygen applications.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8faf6"/>
+      <stop offset="1" stop-color="#dfe9dc"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#315b42"/>
+      <stop offset="1" stop-color="#193925"/>
+    </linearGradient>
+    <linearGradient id="hydrogen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24cb54"/>
+      <stop offset="1" stop-color="#6cbd74"/>
+    </linearGradient>
+  </defs>
+  <!-- Neutral landscape keeps the visual environmental without turning the whole panel green. -->
+  <rect width="720" height="560" rx="26" fill="url(#sky)"/>
+  <circle cx="595" cy="112" r="60" fill="#d3e4c9"/>
+  <circle cx="595" cy="112" r="37" fill="#f3d982"/>
+  <path d="M0 329 116 238l98 71 116-112 118 105 93-72 179 110v220H0Z" fill="#d3e0cf"/>
+  <path d="m0 366 142-72 106 64 132-90 115 83 105-62 120 79v192H0Z" fill="#9fb99f"/>
+  <path d="M0 412q164-68 348 0t372 0v148H0Z" fill="#607f62"/>
+  <path d="M0 451q180-60 360 0t360 0v109H0Z" fill="#355b40"/>
+
+  <!-- Solar array: a simple, editable symbol for renewable electricity. -->
+  <g stroke="#d7e5d7" stroke-width="3">
+    <path d="m38 257 190-45 30 91-195 46Z" fill="url(#panel)" stroke="#244b34" stroke-width="5"/>
+    <path d="m85 246 27 91m25-103 27 91m25-103 27 91M48 282l191-45m-181 74 190-45" fill="none" opacity=".8"/>
+    <path d="m104 346-18 83m101-104 18 82" fill="none" stroke="#315b42" stroke-width="7"/>
+  </g>
+  <text x="50" y="188" fill="#284a32" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">RENEWABLE POWER</text>
+
+  <!-- The process equipment is deliberately illustrative, not a facility photograph. -->
+  <g>
+    <rect x="289" y="184" width="160" height="224" rx="18" fill="#f8faf6" stroke="#294c35" stroke-width="5"/>
+    <rect x="306" y="205" width="126" height="14" rx="7" fill="#dce8da"/>
+    <rect x="311" y="239" width="116" height="137" rx="10" fill="#213f2c"/>
+    <path d="M330 239v137m78-137v137" stroke="#466e4c" stroke-width="2"/>
+    <circle cx="369" cy="289" r="32" fill="#f8faf6"/>
+    <path d="M369 263c-14 18-21 27-21 38a21 21 0 0 0 42 0c0-11-7-20-21-38Z" fill="url(#hydrogen)"/>
+    <text x="369" y="317" fill="#173523" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">H₂</text>
+    <rect x="321" y="388" width="98" height="12" rx="6" fill="#b6c8b3"/>
+    <circle cx="328" cy="211" r="3" fill="#14bd4b"/>
+    <circle cx="342" cy="211" r="3" fill="#e1be56"/>
+    <circle cx="356" cy="211" r="3" fill="#d7846d"/>
+  </g>
+  <text x="290" y="162" fill="#284a32" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">GREEN HYDROGEN</text>
+
+  <!-- Dotted routes connect the concept equipment to its potential local uses. -->
+  <g fill="none" stroke="#e4f0e2" stroke-linecap="round" stroke-width="4" stroke-dasharray="2 12">
+    <path d="M245 304h42"/>
+    <path d="M450 285h47"/>
+    <path d="M450 333h47"/>
+  </g>
+
+  <!-- Agricultural rows and medical oxygen cylinder represent intended applications. -->
+  <g>
+    <path d="M510 384q55-45 125-24v72q-70-20-125 24Z" fill="#e6efdf"/>
+    <path d="M514 397q48-34 119-20m-119 38q47-31 119-15m-113 32q46-27 113-11" fill="none" stroke="#4b7951" stroke-width="5" stroke-linecap="round"/>
+    <path d="M542 347v-28a17 17 0 0 1 34 0v28" fill="none" stroke="#f8faf6" stroke-width="8"/>
+    <rect x="534" y="342" width="50" height="96" rx="19" fill="#f8faf6" stroke="#294c35" stroke-width="4"/>
+    <rect x="546" y="370" width="26" height="6" rx="3" fill="#14bd4b"/>
+    <rect x="557" y="360" width="5" height="26" rx="2.5" fill="#14bd4b"/>
+    <path d="M610 343v-24" stroke="#f8faf6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="610" cy="338" r="17" fill="#f8faf6" stroke="#294c35" stroke-width="3"/>
+    <path d="M610 329v10l7 4" fill="none" stroke="#294c35" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="504" y="468" fill="#f8faf6" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">AGRICULTURE · OXYGEN</text>
+
+  <rect x="25" y="500" width="670" height="38" rx="19" fill="#183624" opacity=".94"/>
+  <circle cx="51" cy="519" r="5" fill="#16c54c"/>
+  <text x="69" y="523" fill="#f8faf6" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">RENEWABLE ENERGY</text>
+  <path d="M225 519h49" stroke="#82aa84" stroke-width="2"/>
+  <text x="291" y="523" fill="#f8faf6" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">HYDROGEN</text>
+  <path d="M399 519h49" stroke="#82aa84" stroke-width="2"/>
+  <text x="464" y="523" fill="#f8faf6" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">LOCAL APPLICATIONS</text>
+</svg>

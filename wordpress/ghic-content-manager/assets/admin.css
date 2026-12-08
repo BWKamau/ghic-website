@@ -1,0 +1,148 @@
+.ghic-cm-sidebar-intro,
+.ghic-cm-sidebar-hint {
+  color: #646970;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ghic-cm-sidebar-photo {
+  margin: 12px 0;
+  padding: 12px 0;
+  border-top: 1px solid #dcdcde;
+}
+
+.ghic-cm-sidebar-photo > strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.ghic-cm-sidebar-empty {
+  display: grid;
+  place-items: center;
+  min-height: 112px;
+  overflow: hidden;
+  background: #e9eee7;
+  color: #50575e;
+  font-size: 12px;
+}
+
+.ghic-cm-sidebar-photo > img {
+  display: block;
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+}
+
+.ghic-cm-sidebar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.ghic-cm-editor-panel ol {
+  margin-left: 18px;
+}
+
+.ghic-cm-editor-panel li {
+  margin-bottom: 8px;
+}
+
+.ghic-cm-list-thumbnail {
+  width: 72px;
+  height: 54px;
+  object-fit: cover;
+}
+
+.ghic-cm-photo-total {
+  display: inline-block;
+  margin-left: 8px;
+  color: #50575e;
+  font-size: 12px;
+}
+
+.ghic-cm-missing-photo {
+  color: #8a2424;
+  font-weight: 600;
+}
+
+.ghic-cm-sidebar-fields .components-base-control {
+  margin-bottom: 12px;
+}
+
+.ghic-cm-add-photos {
+  width: 100%;
+  justify-content: center;
+}
+
+.ghic-cm-photo-count {
+  margin: 10px 0;
+  color: #50575e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ghic-cm-album-photo {
+  margin: 12px 0;
+  padding: 10px;
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+}
+
+.ghic-cm-album-photo > img {
+  display: block;
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+}
+
+.ghic-cm-album-photo-number {
+  margin: 9px 0 2px;
+  color: #646970;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.ghic-cm-album-photo-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 4px 0 10px;
+}
+
+.ghic-cm-album-photo-actions .components-button {
+  min-width: 32px;
+  justify-content: center;
+}
+
+.ghic-cm-album-photo .components-base-control {
+  margin-bottom: 10px;
+}
+
+.ghic-cm-milestone-form {
+  padding: 6px 0;
+}
+
+.ghic-cm-field-row {
+  margin: 14px 0;
+}
+
+.ghic-cm-field-row > label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.ghic-cm-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ghic-cm-dashboard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}

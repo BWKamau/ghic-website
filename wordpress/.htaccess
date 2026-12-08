@@ -1,0 +1,17 @@
+# Apply these redirects before the WordPress front-controller rules.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(about|technology|impact|partners|updates|gallery|contact|privacy|cookies|terms)\.html$ /wordpress/$1/ [R=301,L,NE]
+</IfModule>
+
+# BEGIN WordPress
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /wordpress/
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /wordpress/index.php [L]
+</IfModule>
+# END WordPress

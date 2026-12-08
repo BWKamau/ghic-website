@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Update this sitemap if the production domain or public page URLs change. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ghic.adnyeri.org/</loc></url>
+  <url><loc>https://ghic.adnyeri.org/about.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/technology.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/impact.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/partners.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/updates.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/gallery.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/contact.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/privacy.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/cookies.html</loc></url>
+  <url><loc>https://ghic.adnyeri.org/terms.html</loc></url>
+</urlset>

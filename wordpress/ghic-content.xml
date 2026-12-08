@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<title>Green Hydrogen Innovations Centre</title>
+<link>https://ghic.adnyeri.org</link>
+<description>Driving sustainable agriculture, clean energy and healthcare through green hydrogen innovation.</description>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<language>en-KE</language>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>https://ghic.adnyeri.org</wp:base_site_url>
+<wp:base_blog_url>https://ghic.adnyeri.org</wp:base_blog_url>
+<item>
+<title>GHIC | Green Hydrogen Innovations Centre</title>
+<link>https://ghic.adnyeri.org/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-home</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="hero hero-home">
+        <div class="hero-media">
+          <figure class="hero-visual">
+            <img src="wp-content/themes/ghic-theme/assets/images/project/ghic-landing-banner.webp" width="2057" height="764" fetchpriority="high" decoding="async" alt="Illustration of the proposed GHIC green-hydrogen project.">
+          </figure>
+        </div>
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <p class="eyebrow"><span class="eyebrow-line"></span> An Archdiocese of Nyeri initiative</p>
+            <h1>Green hydrogen,<br><em>rooted in Nyeri.</em></h1>
+            <p class="hero-intro">The Green Hydrogen Innovations Centre at Nyeri Hill Farm is being developed to explore how renewable energy and hydrogen technologies could support agriculture and healthcare.</p>
+            <div class="hero-actions"><a class="button button-green" href="/about/">Discover GHIC <span aria-hidden="true">↗</span></a><a class="text-link text-link-green" href="/technology/">Explore the technology <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="hero-meta" aria-label="Project details">
+            <span><strong>LOCATION</strong> Nyeri Hill Farm · Mathari, Kenya</span>
+            <span><strong>PHASE 1 DEMONSTRATION</strong> March 2026 – October 2028</span>
+            <span><strong>CORE PROCESS</strong> 220 kW AEM Water Electrolysis</span>
+            <span><strong>TARGET OUTPUTS</strong> Green Ammonia &amp; Medical Oxygen</span>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="funding-attribution" aria-labelledby="funding-title">
+        <div class="container funding-attribution-inner">
+          <p class="section-label" id="funding-title"><span>01</span> Project financing</p>
+          <p>The project is financed through the Accelerate-to-Demonstrate (A2D) Facility, managed by the United Nations Industrial Development Organization (UNIDO) and funded by the UK Government, and co-financed by the Archdiocese of Cologne through Starkmacher Impact.</p>
+        </div>
+      </section>
+
+      
+      <section class="section-pad home-about">
+        <div class="container split-layout">
+          <div><p class="section-label"><span>02</span> About the centre</p><p class="eyebrow"><span class="eyebrow-line"></span> Innovation with a local purpose</p><h2>A clean-energy project connected to <em>real community needs.</em></h2></div>
+          <div class="section-copy"><p>GHIC is an initiative of the Archdiocese of Nyeri exploring the practical application of green hydrogen for sustainable agriculture and healthcare.</p><a class="text-link text-link-green" href="/about/">Learn about GHIC <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      
+      <section class="capacity">
+        <div class="container capacity-inner">
+          <div class="capacity-heading"><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Project ambition</p><h2>Designed for<br><em>meaningful scale.</em></h2><p>Indicative proposed annual production capacities, subject to technical validation and final approval.</p></div>
+          <div class="capacity-stat"><div class="stat-top"><span>AGRICULTURE</span></div><strong>56,800 <small>kg</small></strong><span class="stat-caption">Green ammonia-based fertilizer</span><span class="stat-foot">Proposed annual capacity</span></div>
+          <div class="capacity-stat"><div class="stat-top"><span>HEALTHCARE</span></div><strong>56.4 <small>M L</small></strong><span class="stat-caption">Medical oxygen</span><span class="stat-foot">Proposed annual capacity</span></div>
+          <p class="capacity-disclaimer">Indicative project figures; confirm approved specifications before publication.</p>
+        </div>
+      </section>
+
+      <section class="section-pad home-pathway" aria-labelledby="pathway-title">
+        <div class="container">
+          <div class="home-pathway-heading">
+            <div><p class="section-label"><span>03</span> The proposed process</p><h2 id="pathway-title">From clean energy <em>to practical applications.</em></h2></div>
+            <p>Renewable electricity and water feed a proposed AEM electrolysis process. Hydrogen and oxygen leave as separate streams; each needs further processing and verification before any intended use.</p>
+          </div>
+          <figure class="ghic-process-figure">
+            <img src="wp-content/themes/ghic-theme/assets/images/project/ghic-process-map.webp" width="1365" height="768" loading="lazy" decoding="async" alt="Illustrative process diagram: solar electricity and water enter AEM electrolysis, then hydrogen proceeds to ammonia synthesis for potential fertilizer use while oxygen goes through purification and testing before potential medical use.">
+            <figcaption>Illustrative process; final design requires technical validation.</figcaption>
+          </figure>
+          <p class="ghic-process-mobile-summary"><strong>In brief:</strong> renewable electricity and water feed AEM electrolysis. Hydrogen may be used in a further ammonia-synthesis process for fertilizer; oxygen would need purification and quality testing before any medical use.</p>
+          <a class="text-link text-link-green home-pathway-link" href="/technology/">Explore how the technology works <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-heading-simple"><p class="section-label"><span>04</span> Explore the project</p><h2>Technology with a <em>practical purpose.</em></h2></div>
+          <!-- wp:html -->
+<div class="page-card-grid">
+            <article class="page-card"><span>01 / PROCESS</span><h3><a href="/technology/">Our technology</a></h3><p>Renewable energy, AEM electrolysis, green hydrogen and its potential applications.</p><b><a href="/technology/">Explore technology ↗</a></b></article>
+            <article class="page-card"><span>02 / APPLICATIONS</span><h3><a href="/impact/">Our impact</a></h3><p>How GHIC aims to connect innovation with agriculture, healthcare and the environment.</p><b><a href="/impact/">Explore our impact ↗</a></b></article>
+            <article class="page-card"><span>03 / COLLABORATION</span><h3><a href="/partners/">Our partners</a></h3><p>Institutions and supporters contributing to the GHIC initiative.</p><b><a href="/partners/">Meet the partners ↗</a></b></article>
+          </div>
+<!-- /wp:html -->
+        </div>
+      </section>
+
+      
+      <section class="section-pad updates-preview"><div class="container split-layout"><div><p class="section-label"><span>05</span> Technical progress</p><h2>Project development <em>is advancing.</em></h2></div><div class="section-copy"><p><strong>February–July 2026:</strong> lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><a class="text-link text-link-green" href="/updates/">Read the project update ↗</a></div></div></section>
+
+      <section class="section-pad home-video" aria-labelledby="home-video-title">
+        <div class="container home-video-layout">
+          <div class="home-video-copy">
+            <p class="section-label"><span>06</span> GHIC on film</p>
+            <h2 id="home-video-title">The project, <em>in motion.</em></h2>
+            <p>A dedicated space for an approved introduction, project walkthrough, or event film when one is ready to share.</p>
+          </div>
+          <div class="home-video-preview" role="img" aria-label="Video placeholder. No project video has been published here yet.">
+            <span class="home-video-play" aria-hidden="true"><span></span></span>
+            <span class="home-video-label">GHIC PROJECT VIDEO</span>
+            <small>An approved video will appear here when available.</small>
+          </div>
+        </div>
+      </section>
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1000</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>ghic-home</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[The Green Hydrogen Innovations Centre is an initiative of the Archdiocese of Nyeri exploring green hydrogen solutions for agriculture and healthcare.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>About GHIC | Green Hydrogen Innovations Centre</title>
+<link>https://ghic.adnyeri.org/about/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-about</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="page-hero"><div class="container page-hero-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> About the centre</p><h1>Innovation for a <em>sustainable future.</em></h1><p class="hero-intro">GHIC is an initiative of the Archdiocese of Nyeri, demonstrating how green hydrogen technologies could support sustainable agriculture, healthcare and environmental stewardship.</p></div>
+        
+        <div class="image-placeholder image-placeholder-photo" role="img" aria-label="GHIC groundbreaking photo at Nyeri Hill Farm"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/Ground%20breakin/Site%20breaking.jpg" alt="" fetchpriority="high" decoding="async"><span>ABOUT GHIC</span><small>Groundbreaking at Nyeri Hill Farm</small></div>
+      </div></section>
+
+      
+      <section class="section-pad"><div class="container article-grid"><aside class="article-index"><span>01</span><strong>Who we are</strong><a href="#background">Background</a><a href="#vision">Vision & mission</a><a href="#objectives">Objectives</a><a href="#phase-two">Phase 2 and beyond</a><a href="#approach">Our approach</a></aside>
+        <div class="article-content"><p class="eyebrow"><span class="eyebrow-line"></span> Who we are</p><h2>A demonstration initiative rooted in <em>Nyeri.</em></h2>
+          <p class="body-large">The Green Hydrogen Innovations Centre (GHIC) is an initiative of the Archdiocese of Nyeri, located at Nyeri Hill Farm in Mathari, Nyeri County, Kenya.</p>
+          <p>The Centre is being established to demonstrate practical applications of green hydrogen technology in addressing development challenges, particularly in agriculture and healthcare.</p>
+          <p>Through renewable energy, water electrolysis and proposed green ammonia production, GHIC aims to connect clean-energy innovation with agricultural productivity and access to medical oxygen. The initiative brings together technology providers, development partners, institutional stakeholders and local expertise.</p>
+        </div>
+      </div></section>
+
+      
+      <section class="editorial-band" id="background"><div class="container editorial-grid">
+        <div class="image-placeholder image-placeholder-photo image-placeholder-photo-portrait" role="img" aria-label="Canola fields at Nyeri Hill Farm"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/Agriculture/Canola%20fields.jpg" alt="" loading="lazy" decoding="async"><span>NYERI HILL FARM</span><small>Canola fields at Nyeri Hill Farm</small></div>
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> Our background</p><h2>Innovation connected to <em>the land.</em></h2><p>The Archdiocese of Nyeri’s broader commitment to environmental stewardship and sustainable development provides the institutional context for GHIC.</p><p>Through agricultural operations at Nyeri Hill Farm, the Archdiocese identified an opportunity to explore how renewable energy and emerging technologies could contribute to sustainable production and address essential community needs.</p><p>The initiative brings together green hydrogen production, proposed green ammonia synthesis and oxygen recovery in an integrated demonstration project.</p></div>
+      </div></section>
+
+      
+      <section class="section-pad" id="vision"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>02</span> Our direction</p><h2>Purpose, with a <em>clear direction.</em></h2></div>
+        <div class="statement-grid"><article class="statement-card"><span>VISION ·</span><h3>Our vision</h3><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores ab odio non nobis provident molestias reprehenderit dolores eveniet doloribus vel tenetur rem, necessitatibus, magni quis, excepturi corporis cumque illo quam?</p></article><article class="statement-card"><span>MISSION </span><h3>Our mission</h3><p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sit in modi similique. Expedita praesentium repellendus ullam beatae quod provident perferendis ducimus culpa explicabo iure. Iste minus beatae quod id deleniti?</p></article></div>
+        <p class="editorial-note">These are proposed institutional statements for review and approval; they are not presented as quotations from an approved GHIC policy.</p>
+      </div></section>
+
+      
+      <section class="editorial-band" id="objectives"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>03</span> Our objectives</p><h2>What GHIC <em>seeks to do.</em></h2></div>
+        <ol class="objective-list"><li>Demonstrate the production of green hydrogen using renewable energy.</li><li>Explore green ammonia production for agricultural fertilizer applications.</li><li>Recover and purify oxygen generated during electrolysis for potential medical applications.</li><li>Demonstrate integration of clean-energy technologies with agricultural operations.</li><li>Promote sustainable agricultural production and explore alternatives to conventional fertilizer supply chains.</li><li>Support knowledge sharing, technical capacity development and innovation in green hydrogen technologies.</li><li>Contribute to environmental sustainability and climate action.</li></ol>
+      </div></section>
+
+      
+      <section class="section-pad future-roadmap" id="phase-two">
+        <div class="container">
+          <div class="section-heading-simple future-roadmap-heading">
+            <p class="section-label"><span>04</span> Longer-term development</p>
+            <h2>Phase 2 and <em>beyond.</em></h2>
+            <p class="phase-subtitle">From demonstration to wider application.</p>
+            <p class="section-lede">The initial project is designed to demonstrate an integrated green hydrogen system at Nyeri Hill Farm. The experience and operational lessons can provide a foundation for future applications in Kenya and beyond.</p>
+          </div>
+
+          <div class="phase-one-panel">
+            <div class="phase-one-label"><span>FUNDED INITIAL PROJECT</span><strong>Phase 1 · Demonstration</strong><span>March 2026 – October 2028</span></div>
+            <div class="phase-one-copy">
+              <p>The first phase will demonstrate how renewable energy can power water electrolysis to produce green hydrogen and oxygen, and how these outputs could support green ammonia-based fertilizer and purified oxygen for intended medical applications.</p>
+              <p>It is intended to test an integrated technical approach in its local setting and build practical experience. Consolata Hospital Mathari is identified as an intended healthcare beneficiary; medical use depends on appropriate quality assurance and regulatory requirements.</p>
+            </div>
+          </div>
+
+          <div class="phase-sequence" aria-label="GHIC development pathway">
+            <article class="phase-step phase-step-current"><span>01</span><div><h3>Demonstration</h3><p>Establish and operate the initial integrated system at Nyeri Hill Farm.</p><small>Funded project · March 2026 – October 2028</small></div></article>
+            <article class="phase-step"><span>02</span><div><h3>Expansion and application</h3><p>Explore wider agricultural and healthcare applications, research, partnerships and skills development.</p><small>Longer-term ambition · subject to future planning and support</small></div></article>
+            <article class="phase-step"><span>03</span><div><h3>Replication and scale</h3><p>Share lessons and assess whether similar approaches could suit other places and needs.</p><small>Future possibility · not an approved project commitment</small></div></article>
+          </div>
+
+          <div class="future-work-heading">
+            <p class="eyebrow"><span class="eyebrow-line"></span> The next stage of development</p>
+            <h3>Building on what the demonstration can teach.</h3>
+          </div>
+          <div class="future-work-grid">
+            <article class="future-work-card"><span>01 / AGRICULTURE</span><h4>Expanding agricultural applications</h4><p>Building on the initial fertilizer demonstration, future work could explore locally produced green ammonia-based fertilizer with neighbouring farms, agricultural institutions and farming communities. Collaboration could help assess practical use, accessibility and potential benefits, including how local production might contribute to more sustainable agriculture and reduce dependence on conventional supply chains.</p></article>
+            <article class="future-work-card"><span>02 / HEALTHCARE</span><h4>Extending healthcare applications</h4><p>After the initial oxygen recovery and purification work for intended medical use, later development could assess whether locally produced medical oxygen could serve other facilities. Any extension would require appropriate infrastructure, medical-grade quality assurance, safe storage, distribution arrangements and regulatory compliance.</p></article>
+            <article class="future-work-card"><span>03 / RESEARCH & TRAINING</span><h4>Developing knowledge and skills</h4><p>GHIC could become a platform for practical learning, applied research and technical capacity development. Collaboration with universities, technical institutions, technology providers and development partners could support knowledge exchange, demonstrations and training across renewable energy, engineering, agriculture and healthcare.</p></article>
+            <article class="future-work-card"><span>04 / LOCAL CAPACITY</span><h4>Strengthening technical partnerships</h4><p>Future phases could build on initial partnerships to grow local expertise in operating, maintaining and applying green hydrogen systems. Stronger institutional collaboration and locally grounded technical knowledge would help ensure that solutions can be understood and adapted to local conditions.</p></article>
+            <article class="future-work-card future-work-card-wide"><span>05 / REGIONAL LEARNING</span><h4>Exploring replication and wider regional impact</h4><p>Lessons from Nyeri Hill Farm could inform similar initiatives for agricultural settings, healthcare institutions and communities in Kenya and across Africa. This would mean sharing technical knowledge, documenting implementation experience, understanding local needs and forming partnerships suited to each context—not simply copying equipment from one site to another.</p></article>
+          </div>
+
+          <aside class="future-ambition">
+            <p class="section-label section-label-light"><span>LONG-TERM AMBITION</span></p>
+            <h3>From one demonstration to a centre for practical innovation.</h3>
+            <p>GHIC seeks to grow beyond a single installation into a centre for collaboration and knowledge exchange—connecting clean-energy technology with the everyday needs of agriculture, healthcare and sustainable development.</p>
+          </aside>
+          <p class="future-caveat">Phases beyond the initial project describe GHIC’s longer-term ambition only. They are exploratory possibilities, not funded, approved or committed deliverables.</p>
+        </div>
+      </section>
+
+      
+      <section class="section-pad" id="approach"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>05</span> Our approach</p><h2>Three connected <em>areas of work.</em></h2></div>
+        <div class="pillar-grid">
+          <article class="pillar-card"><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative clean-energy image, not GHIC equipment or site photography"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/Clean-energy%20innovation.jpeg" alt="" loading="lazy" decoding="async"><span>CLEAN ENERGY</span><small>Illustrative clean-energy image · not GHIC equipment or site photography</small></div><h3>Clean-energy innovation</h3><p>Demonstrating how renewable electricity can power water electrolysis to produce green hydrogen and oxygen.</p></article>
+          <article class="pillar-card"><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Canola fields at Nyeri Hill Farm"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/Agriculture/Canola%20fields.jpg" alt="" loading="lazy" decoding="async"><span>SUSTAINABLE AGRICULTURE</span><small>Canola fields at Nyeri Hill Farm</small></div><h3>Sustainable agriculture</h3><p>Exploring green ammonia production as a potential pathway to locally produced agricultural fertilizer.</p></article>
+          <article class="pillar-card"><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative healthcare facility image"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/Hospitall.jpg" alt="" loading="lazy" decoding="async"><span>HEALTHCARE SUPPORT</span><small>Illustrative healthcare facility image</small></div><h3>Healthcare support</h3><p>Exploring oxygen recovery, purification and quality assurance for intended medical applications.</p></article>
+        </div>
+      </div></section>
+
+      
+      <section class="editorial-band"><div class="container split-layout"><div><p class="section-label"><span>06</span> Institutional home</p><p class="eyebrow"><span class="eyebrow-line"></span> An initiative of the Archdiocese</p><h2>Care for creation, put into <em>practice.</em></h2></div><div class="section-copy"><p>GHIC is presented through its own project platform while remaining an initiative of the Archdiocese of Nyeri.</p><p>The initiative explores how technological innovation can contribute to practical challenges in agriculture and healthcare while promoting care for creation.</p></div></div></section>
+
+      
+      <section class="section-pad"><div class="container location-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> Where we are located</p><h2>Nyeri Hill Farm,<br><em>Mathari, Kenya.</em></h2><p>GHIC is situated within the agricultural environment of Nyeri Hill Farm, providing a setting to demonstrate the integration of green hydrogen technology with agricultural operations.</p><strong>Nyeri Hill Farm, Mathari, Nyeri County, Kenya</strong></div>
+        
+        <div class="image-placeholder image-placeholder-map" role="img" aria-label="Map of Nyeri Hill Farm in Mathari, Nyeri County"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2264.4155465074923!2d36.92380019328345!3d-0.39032210363590836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18285d006bdee423%3A0x1375203f392a0aab!2sGreen%20Hydrogen%20Innovations%20Centre!5e1!3m2!1sen!2ske!4v1796732212430!5m2!1sen!2ske" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><span>PROJECT LOCATION</span><small>Nyeri Hill Farm · Mathari, Nyeri County</small></div>
+      </div></section>
+
+      
+      <section class="editorial-band"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>07</span> Our journey</p><h2>Project <em>milestones.</em></h2></div>
+        <!-- wp:shortcode -->
+[ghic_milestones]
+<!-- /wp:shortcode -->
+        <p class="editorial-note">Milestone descriptions and dates are based on supplied project materials; confirm event records and approved wording before publication.</p>
+      </div></section>
+
+      
+      <section class="section-pad"><div class="container callout-row"><div><p class="eyebrow"><span class="eyebrow-line"></span> Continue exploring</p><h2>Discover what GHIC <em>is working towards.</em></h2></div><div><a class="text-link text-link-green" href="/technology/">Explore our technology ↗</a><a class="text-link text-link-green" href="/impact/">Discover our impact ↗</a></div></div></section>
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1001</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>about</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Learn about the Green Hydrogen Innovations Centre, its vision, mission, objectives, location and journey.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>Our Technology | GHIC</title>
+<link>https://ghic.adnyeri.org/technology/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-technology</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="page-hero"><div class="container page-hero-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> Our technology</p><h1>From renewable power to <em>practical applications.</em></h1><p class="hero-intro">GHIC is being developed to demonstrate how clean electricity and water electrolysis can connect green hydrogen production with agriculture and healthcare.</p></div><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of a solar panel farm; not GHIC equipment or the project site"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/solar-panels-placeholder.jpg" alt="" fetchpriority="high" decoding="async"><span>GHIC TECHNOLOGY</span><small>Illustrative stock image · not GHIC equipment or site photography</small></div></div></section>
+
+      
+      <section class="section-pad"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>01</span> The process</p><h2>How the proposed system <em>fits together.</em></h2><p class="section-lede">The process below is an explanatory overview. Final equipment configuration, operating data and product specifications require technical confirmation.</p></div>
+        <div class="process-line process-page">
+          <article class="process-card"><span class="process-number">01</span><p class="process-kicker">Energy input</p><h3>Renewable electricity</h3><p>Renewable electricity is intended to provide the power for the project’s proposed electrolysis process.</p><span class="process-tag">Renewable power</span></article><span class="process-connector" aria-hidden="true">→</span>
+          <article class="process-card"><span class="process-number">02</span><p class="process-kicker">Conversion</p><h3>AEM electrolysis</h3><p>Anion exchange membrane electrolysis uses electricity to split water into hydrogen and oxygen.</p><span class="process-tag">Water + electricity</span></article><span class="process-connector" aria-hidden="true">→</span>
+          <article class="process-card"><span class="process-number">03</span><p class="process-kicker">Potential products</p><h3>Hydrogen and oxygen</h3><p>Hydrogen may support further processing. Oxygen is a co-product that requires purification and quality testing for its intended use.</p><span class="process-tag">Product quality matters</span></article>
+        </div>
+      </div></section>
+
+      
+      <section class="editorial-band"><div class="container editorial-grid"><div class="image-placeholder image-placeholder-wide image-placeholder-contain" role="img" aria-label="Placeholder for an approved GHIC process diagram"><span>PROCESS DIAGRAM</span><small>Replace with an approved technical diagram or facility photograph</small></div><div><p class="eyebrow"><span class="eyebrow-line"></span> AEM electrolysis</p><h2>Turning water and electricity into <em>hydrogen.</em></h2><p>In electrolysis, electrical energy is used to separate water into hydrogen and oxygen. When the electricity comes from renewable sources, the hydrogen-production pathway can be described as green, subject to the project’s energy supply and technical accounting.</p><p>GHIC’s specific system design, capacity, operating profile and integration with renewable power should be described only after confirmation by the project’s technical team.</p></div></div></section>
+
+      
+      <section class="section-pad"><div class="container article-grid"><aside class="article-index"><span>02</span><strong>Potential applications</strong></aside><div class="article-content"><p class="eyebrow"><span class="eyebrow-line"></span> Green ammonia</p><h2>A potential pathway to <em>agricultural fertilizer.</em></h2><p class="body-large">Green hydrogen can be used as an input to ammonia synthesis. GHIC is exploring green ammonia-based fertilizer as an application linked to local agriculture.</p><p>Process design, nitrogen sourcing, fertilizer formulation, safety requirements and final product specifications need to be established through engineering and approvals. Project capacities are indicative until confirmed.</p><a class="text-link text-link-green" href="/impact/">See the agricultural context ↗</a></div></div></section>
+
+      
+      <section class="editorial-band"><div class="container split-layout"><div><p class="section-label"><span>03</span> Oxygen recovery</p><p class="eyebrow"><span class="eyebrow-line"></span> Healthcare application</p><h2>Oxygen as a co-product, with <em>quality at the centre.</em></h2></div><div class="section-copy"><p>Electrolysis produces oxygen alongside hydrogen. The project is exploring whether recovered oxygen can be purified for intended medical applications.</p><p>Oxygen from an electrolyser is not automatically medical grade. Any supply for healthcare requires suitable purification, monitoring, quality assurance, approvals and reliable distribution.</p><a class="text-link text-link-green" href="/impact/">Learn about intended benefits ↗</a></div></div></section>
+
+      
+      <section class="section-pad"><div class="container callout-row"><div><p class="eyebrow"><span class="eyebrow-line"></span> Technical development</p><h2>Engineering details will be shared as they are <em>confirmed.</em></h2></div><div><p>Facility specifications and production pathways are under development.</p><a class="text-link text-link-green" href="/contact/">Contact the Archdiocese ↗</a></div></div></section>
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1002</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>technology</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Explore the Green Hydrogen Innovations Centre's proposed renewable energy, AEM electrolysis, green hydrogen and oxygen process.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>Our Impact | GHIC</title>
+<link>https://ghic.adnyeri.org/impact/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-impact</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="page-hero"><div class="container page-hero-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> Our impact</p><h1>Innovation in service of <em>development.</em></h1><p class="hero-intro">GHIC is exploring how clean-energy technologies could connect to practical needs in agriculture, healthcare and environmental sustainability.</p></div><div class="image-placeholder" role="img" aria-label="Placeholder for approved GHIC community photography"><span>COMMUNITY & IMPACT</span><small>Replace with an approved local project image</small></div></div></section>
+
+      
+      <section class="section-pad"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>01</span> Areas of focus</p><h2>Benefits we are working <em>towards.</em></h2><p class="section-lede">The project is under development. The themes below describe intended applications, not independently measured results.</p></div>
+        <div class="impact-page-grid">
+          <article class="impact-page-card"><span>01 / AGRICULTURE</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of an agricultural crop field; not GHIC or Nyeri Hill Farm"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/agriculture-placeholder.jpg" alt="" loading="lazy" decoding="async"><span>AGRICULTURE PHOTO</span><small>Illustrative stock image · not GHIC or Nyeri Hill Farm</small></div><h2>Agriculture</h2><p>GHIC is exploring green ammonia-based fertilizer as a potential locally relevant input for farming and more resilient food systems.</p><p>Final fertilizer products, production quantities, affordability and agronomic performance require technical development and field evaluation.</p></article>
+          <article class="impact-page-card"><span>02 / HEALTHCARE</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of a medical oxygen cylinder valve; not GHIC equipment"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/Hospitall.jpg" alt="" loading="lazy" decoding="async"><span>HEALTHCARE PHOTO</span><small>Illustrative cylinder-valve detail · not GHIC equipment or medical-grade oxygen</small></div><h2>Healthcare</h2><p>The project aims to explore recovery and purification of oxygen generated during electrolysis for intended medical use.</p><p>Any healthcare supply depends on medical-grade quality assurance, regulatory approval, safe storage and reliable distribution.</p></article>
+          <article class="impact-page-card"><span>03 / ENVIRONMENT</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of a solar panel farm; not GHIC equipment or the project site"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/solar-panels-placeholder.jpg" alt="" loading="lazy" decoding="async"><span>ENVIRONMENT PHOTO</span><small>Illustrative stock image · not GHIC equipment or site photography</small></div><h2>Environment</h2><p>GHIC links its ambitions to renewable energy and lower-carbon production pathways, in support of environmental stewardship.</p><p>Environmental benefits should be quantified against an agreed baseline and project-specific evidence as the design develops.</p></article>
+        </div>
+      </div></section>
+
+      
+      <section class="capacity"><div class="container capacity-inner"><div class="capacity-heading"><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Proposed project capacities</p><h2>Planning figures,<br><em>not reported results.</em></h2><p>These indicative targets were supplied for project planning and are subject to technical validation and approval.</p></div><div class="capacity-stat"><div class="stat-top"><span>AGRICULTURE</span></div><strong>56,800 <small>kg</small></strong><span class="stat-caption">Green ammonia-based fertilizer</span><span class="stat-foot">Indicative proposed annual capacity</span></div><div class="capacity-stat"><div class="stat-top"><span>HEALTHCARE</span></div><strong>56.4 <small>M L</small></strong><span class="stat-caption">Medical oxygen</span><span class="stat-foot">Indicative proposed annual capacity</span></div><p class="capacity-disclaimer">Do not describe these figures as current production or delivered impact unless approved operating data confirms them.</p></div></section>
+
+      
+      <section class="section-pad"><div class="container article-grid"><aside class="article-index"><span>02</span><strong>Measure what matters</strong></aside><div class="article-content"><p class="eyebrow"><span class="eyebrow-line"></span> Evidence and accountability</p><h2>Impact should be <em>measured and reported.</em></h2><p class="body-large">As the project develops, GHIC can report verified information about production, use and outcomes alongside the method and period covered.</p><ul class="plain-list"><li>Operational renewable energy and hydrogen data.</li><li>Fertilizer production, quality and agricultural use.</li><li>Oxygen purification, quality testing and delivery information.</li><li>Environmental indicators with a stated baseline and measurement method.</li></ul></div></div></section>
+
+      
+      <section class="editorial-band"><div class="container callout-row"><div><p class="eyebrow"><span class="eyebrow-line"></span> Explore further</p><h2>See how the technology <em>is intended to work.</em></h2></div><div><a class="text-link text-link-green" href="/technology/">Our technology ↗</a><a class="text-link text-link-green" href="/partners/">Project partners ↗</a></div></div></section>
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1003</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>impact</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>3</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Learn about GHIC's intended agricultural, healthcare and environmental applications.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>Partners &amp; Supporters | GHIC</title>
+<link>https://ghic.adnyeri.org/partners/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-partners</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="page-hero"><div class="container page-hero-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> Partners & supporters</p><h1>Progress through <em>collaboration.</em></h1><p class="hero-intro">GHIC brings together institutional leadership, international development support and technical collaboration around a shared clean-energy initiative.</p></div><div class="image-placeholder image-placeholder-photo image-placeholder-landscape" role="img" aria-label="GHIC partners"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/project/Partners.jpg" alt="" fetchpriority="high" decoding="async"><span>PARTNERS PHOTO</span></div></div></section>
+
+      
+      <section class="section-pad"><div class="container">
+        <div class="funding-attribution funding-attribution-compact" aria-labelledby="partner-funding-title">
+          <p class="section-label" id="partner-funding-title"><span>01</span> Project financing</p>
+          <p>The project is financed through the Accelerate-to-Demonstrate (A2D) Facility, managed by the United Nations Industrial Development Organization (UNIDO) and funded by the UK Government, and co-financed by the Archdiocese of Cologne through Starkmacher Impact.</p>
+        </div>
+        <div class="section-heading-simple"><p class="section-label"><span>02</span> Project partners</p><h2>A shared commitment to <em>demonstration and development.</em></h2></div>
+        <div class="partner-detail-list">
+          <article><span>INSTITUTIONAL INITIATIVE</span><div><h2>Archdiocese of Nyeri</h2><p>GHIC is a distinct project and innovation centre initiated by the Archdiocese of Nyeri and based in Nyeri, Kenya.</p></div></article>
+          <article><span>FACILITY MANAGER</span><div><h2>UNIDO</h2><p>The United Nations Industrial Development Organization manages the Accelerate-to-Demonstrate (A2D) Facility programme.</p></div></article>
+          <article><span>FUNDING SUPPORT</span><div><h2>UK Government · A2D Facility</h2><p>The UK Government funds the A2D Facility, which supports the project.</p></div></article>
+          <article><span>CO-FINANCING</span><div><h2>Archdiocese of Cologne · Starkmacher Impact</h2><p>Co-financing is attributed in the supplied project materials to the Archdiocese of Cologne through Starkmacher Impact.</p></div></article>
+          <article><span>CONTRACTOR</span><div><h2>MBR</h2><p>MBR is the contractor for the GHIC project.</p></div></article>
+        </div>
+        
+      </div></section>
+
+      
+      <section class="editorial-band"><div class="container"><p class="eyebrow"><span class="eyebrow-line"></span> International collaboration</p><h2>Technical knowledge, local purpose, <em>shared ambition.</em></h2><p class="section-lede">GHIC’s development depends on collaboration across technology, agriculture, healthcare, energy and institutional partnerships.</p><div class="image-placeholder image-placeholder-logos image-placeholder-contain" role="img" aria-label="GHIC project funding and partner logos"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/project/The%20project%20financed%20through.jpg" alt="" loading="lazy" decoding="async"><span>APPROVED PARTNER LOGOS</span></div></div></section>
+
+      
+      <section class="section-pad"><div class="container callout-row"><div><p class="eyebrow"><span class="eyebrow-line"></span> Work with GHIC</p><h2>Interested in a project <em>conversation?</em></h2></div><div><p>GHIC welcomes technical, research and development collaboration. Project enquiry details will be shared here as they are confirmed.</p><a class="text-link text-link-green" href="/contact/">GHIC project information ↗</a></div></div></section>
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1004</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>partners</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>4</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Meet the institutions and supporters associated with the Green Hydrogen Innovations Centre.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>News &amp; Updates | GHIC</title>
+<link>https://ghic.adnyeri.org/updates/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-updates</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="page-hero"><div class="container page-hero-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> News & updates</p><h1>News from the <em>GHIC project.</em></h1><p class="hero-intro">Follow confirmed milestones, public events and project announcements from the Green Hydrogen Innovations Centre.</p></div><div class="image-placeholder" role="img" aria-label="Placeholder for an approved GHIC event photograph"><span>PROJECT UPDATE PHOTO</span><small>Replace with an approved, dated event image</small></div></div></section>
+
+      
+      <section class="section-pad"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>01</span> Project milestones</p><h2>The GHIC <em>journey.</em></h2><p class="section-lede">Milestones below are based on supplied project information and should be confirmed against official project records.</p></div>
+        <!-- wp:shortcode -->
+[ghic_milestones]
+<!-- /wp:shortcode -->
+        
+      </div></section>
+
+      
+      <section class="editorial-band"><div class="container split-layout"><div><p class="section-label"><span>02</span> Publications</p><p class="eyebrow"><span class="eyebrow-line"></span> Technical report</p><h2>February–July <em>progress summary.</em></h2></div><div class="section-copy"><p> project progress for February–July 2026. Public updates share the approved milestones while detailed financial and internal implementation data remain protected.</p></div></div></section>
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1005</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>updates</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>5</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Project milestones and news from the Green Hydrogen Innovations Centre in Nyeri, Kenya.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key><wp:meta_value><![CDATA[page-updates.php]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Gallery | GHIC</title>
+<link>https://ghic.adnyeri.org/gallery/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-gallery</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="page-hero gallery-page-hero"><div class="container page-hero-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> Project archive · Nyeri, Kenya</p><h1>GHIC, <em>in the making.</em></h1><p class="hero-intro">A growing visual record of the people, partnerships and progress shaping the Green Hydrogen Innovations Centre.</p><a class="button button-green" href="#project-albums">Explore event albums <span aria-hidden="true">↓</span></a></div><div class="image-placeholder gallery-feature-image" role="img" aria-label="Placeholder for an approved GHIC gallery feature photograph"><span>GALLERY FEATURE</span><small>Choose an approved project or event photo in the Page Photos panel</small></div></div></section>
+      
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1006</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>gallery</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>6</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Photos and media from the Green Hydrogen Innovations Centre project in Nyeri, Kenya.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key><wp:meta_value><![CDATA[page-gallery.php]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Contact | GHIC</title>
+<link>https://ghic.adnyeri.org/contact/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-contact</guid>
+<description></description>
+<content:encoded><![CDATA[
+      
+      <section class="page-hero contact-hero"><div class="container page-hero-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> Contact GHIC</p><h1>Let’s explore what <em>we can do together.</em></h1><p class="hero-intro">Connect with the Green Hydrogen Innovations Centre about the project, potential partnerships, research, or media enquiries. GHIC is a distinct project platform and an initiative of the Archdiocese of Nyeri.</p><a class="button button-green" href="#send-enquiry">Send GHIC an enquiry <span aria-hidden="true">↓</span></a></div><div class="image-placeholder contact-hero-image" role="img" aria-label="Placeholder for approved GHIC project photography"><span>GHIC IN ACTION</span><small>Add an approved photo of the project, its people, or Nyeri Hill Farm</small></div></div></section>
+
+      <section class="section-pad contact-channels-section" id="contact-channels"><div class="container"><div class="contact-section-heading"><p class="section-label"><span>01</span> Connect with GHIC</p><h2>What would you like to <em>talk about?</em></h2><p>Choose the enquiry that best fits your interest, then send us a message using the form below.</p></div><div class="contact-channel-grid">
+        <article class="contact-channel-card"><span class="contact-channel-number">01</span><p class="section-label">Project information</p><h3>GHIC and the project</h3><p>Questions about the Centre, its technologies, development journey, or activities at Nyeri Hill Farm.</p><div class="contact-channel-detail"><strong>Project enquiries</strong><a class="text-link text-link-green" href="#send-enquiry" data-enquiry-type="project">Ask about the project <span aria-hidden="true">↗</span></a></div></article>
+        <article class="contact-channel-card"><span class="contact-channel-number">02</span><p class="section-label">Work together</p><h3>Partnerships &amp; research</h3><p>Universities, technical institutions, agricultural organisations, healthcare providers, and potential collaborators.</p><div class="contact-channel-detail"><strong>Partnership enquiries</strong><a class="text-link text-link-green" href="#send-enquiry" data-enquiry-type="partnership">Explore a partnership <span aria-hidden="true">↗</span></a></div></article>
+        <article class="contact-channel-card"><span class="contact-channel-number">03</span><p class="section-label">Media &amp; engagement</p><h3>Stories, visits &amp; events</h3><p>Media requests, speaking invitations, event information, and requests to learn more about GHIC.</p><div class="contact-channel-detail"><strong>Communications enquiries</strong><a class="text-link text-link-green" href="#send-enquiry" data-enquiry-type="media">Contact communications <span aria-hidden="true">↗</span></a></div></article>
+      </div></div></section>
+
+      <section class="section-pad contact-form-section" id="send-enquiry"><div class="container contact-form-layout"><div class="contact-form-intro"><p class="section-label"><span>02</span> Send an enquiry</p><h2>Start a <em>conversation.</em></h2><p>Share a few details and the GHIC team can direct your message to the right people.</p><p class="contact-privacy-note">When configured, your details and message are emailed to GHIC and are not saved in this website’s database. See our <a href="/privacy/">privacy notice</a>.</p></div><form class="ghic-contact-form" id="ghic-contact-form" action="/contact-submit.php" method="post">
+        <div class="contact-form-fields">
+          <div class="ghic-form-field"><label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+          <div class="ghic-form-field"><label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+          <div class="ghic-form-field"><label for="contact-organization">Organisation <span>(optional)</span></label><input id="contact-organization" name="organization" type="text" autocomplete="organization" maxlength="160"></div>
+          <div class="ghic-form-field"><label for="contact-topic">What is your enquiry about?</label><select id="contact-topic" name="topic" required><option value="">Choose a topic</option><option value="project">Project information</option><option value="partnership">Partnerships and research</option><option value="media">Media, visits and events</option><option value="general">Something else</option></select></div>
+          <div class="ghic-form-field ghic-form-field-wide"><label for="contact-message">Your message</label><textarea id="contact-message" name="message" rows="6" maxlength="10000" required></textarea></div>
+          <div class="ghic-form-honeypot" aria-hidden="true"><label for="contact-website">Leave this field empty</label><input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        </div>
+        <label class="ghic-form-consent"><input name="consent" type="checkbox" value="yes" required><span>I agree that GHIC may use these details to respond to my enquiry.</span></label>
+        <p class="ghic-contact-status" data-contact-status role="status" aria-live="polite" hidden></p>
+        <button class="button button-green ghic-form-submit" type="submit">Send enquiry <span aria-hidden="true">↗</span></button>
+      </form></div></section>
+
+      <section class="section-pad contact-location-section" id="project-location"><div class="container contact-details-grid"><div><p class="section-label"><span>03</span> Find the project</p><h2>Nyeri Hill Farm,<br><em>Mathari, Kenya.</em></h2><p>The map below is a Google Maps embed. Confirm the location pin and visitor-access arrangements with the project team before relying on it for directions.</p><div class="contact-location-note"><span class="contact-location-pin" aria-hidden="true">↗</span><div><strong>Visiting the site?</strong><p>Please add confirmed visit arrangements and the appropriate contact before publishing directions.</p></div></div></div>
+        
+        <div class="contact-map-placeholder"><iframe title="Map showing the Green Hydrogen Innovations Centre at Nyeri Hill Farm" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4722.214653860787!2d36.92082477567744!3d-0.38995733530478316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18285d006bdee423%3A0x1375203f392a0aab!2sGreen%20Hydrogen%20Innovations%20Centre!5e1!3m2!1sen!2ske!4v1796732615903!5m2!1sen!2ske" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      </div></section>
+
+      <section class="contact-enquiry-note"><div class="container contact-enquiry-inner"><div><p class="eyebrow"><span class="eyebrow-line"></span> Help us respond usefully</p><h2>A little context makes a <em>big difference.</em></h2></div><p>When you get in touch, include your organisation, the subject of your enquiry, and any relevant dates or next steps. For a proposed collaboration, a brief description of your idea is a helpful start.</p></div></section>
+
+      
+      <section class="editorial-band"><div class="container callout-row"><div><p class="eyebrow"><span class="eyebrow-line"></span> Institutional connection</p><h2>Independent project platform,<br><em>Archdiocese of Nyeri initiative.</em></h2></div><div><p>GHIC shares its own project information, technology, partnerships and updates through this website.</p><a class="text-link text-link-green" href="/about/">Learn more about GHIC <span aria-hidden="true">↗</span></a></div></div></section>
+    ]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1007</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>contact</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>7</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Find the Green Hydrogen Innovations Centre project location and information about connecting with GHIC.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>Privacy Notice | GHIC</title>
+<link>https://ghic.adnyeri.org/privacy/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-privacy</guid>
+<description></description>
+<content:encoded><![CDATA[<div class="container">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Website information</p><h1>Privacy <em>notice.</em></h1>
+      <p class="legal-updated">Last reviewed: 17 November 2026</p>
+      <h2>About this site</h2><p>This website introduces the Green Hydrogen Innovations Centre (GHIC), an initiative of the Archdiocese of Nyeri. It has no visitor accounts, newsletter subscriptions or payments. The contact form asks for your name, email address, optional organisation, enquiry topic and message so GHIC can respond.</p>
+      <h2>Contact enquiries</h2><p>Once configured, a successfully submitted contact form emails your details and message to the GHIC contact address set by the site administrator; the form content is not saved in the website database. A hashed identifier and recent submission time may be stored in a temporary server-side file to limit repeated automated submissions; the hosting provider controls its cleanup. The email may remain in the recipient’s mailbox according to GHIC’s own retention practices. Do not include sensitive personal information in your message.</p>
+      <h2>Information handled when you visit</h2><p>The site does not include analytics, advertising pixels or tracking scripts. As with most websites, the hosting provider may process technical request information such as IP address, browser details and requested page in server security or error logs. Ask the hosting provider or Archdiocese for details about its logging, retention and access practices before launch.</p>
+      <h2>Links to other websites</h2><p>Any external links published by GHIC take visitors away from this project website. The external operator’s privacy practices are governed by its own notices. The Contact page embeds a Google Maps map. Loading it connects your browser with Google, which may receive technical request information and set or read cookies or similar technologies under its own policies. This site does not embed third-party video, web fonts or social-media feeds.</p>
+      <h2>Your questions</h2><p>GHIC-specific privacy contact details will be published on this site once approved. Add the designated privacy contact here before launch.</p>
+      <p class="editorial-note">This draft describes the current static-site design and is not legal advice. Confirm it against the actual hosting configuration and applicable data-protection requirements before publication.</p>
+    </div>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1008</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>privacy</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>8</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Privacy information for visitors to the Green Hydrogen Innovations Centre website.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>Cookie Notice | GHIC</title>
+<link>https://ghic.adnyeri.org/cookies/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-cookies</guid>
+<description></description>
+<content:encoded><![CDATA[<div class="container">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Website information</p><h1>Cookie <em>notice.</em></h1>
+      <p class="legal-updated">Last reviewed: 17 November 2026</p>
+      <h2>Current use</h2><p>The current GHIC site is a static informational website. It does not intentionally set analytics, advertising or preference cookies and does not use local storage for tracking. The mobile menu only uses in-page JavaScript state.</p>
+      <h2>Hosting and external links</h2><p>The hosting provider may use essential technical mechanisms for security or delivery. The Contact page embeds a Google Maps map; loading it connects your browser with Google, which may use cookies or similar storage under its own policies. External websites linked from GHIC may use their own cookies after you choose to visit them. Confirm hosting behavior and any applicable consent requirements before deployment.</p>
+      <h2>If the site changes</h2><p>If analytics, embedded media, forms, or other cookie-setting services are added, update this notice and provide any consent controls required by applicable law before enabling non-essential tracking.</p>
+      <p class="editorial-note">A consent banner is intentionally not shown because no non-essential tracking is configured in the current website code. Reassess after deployment and whenever third-party services are added.</p>
+    </div>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1009</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>cookies</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>9</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Cookie information for the Green Hydrogen Innovations Centre website.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>Terms of Use | GHIC</title>
+<link>https://ghic.adnyeri.org/terms/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-static-page-terms</guid>
+<description></description>
+<content:encoded><![CDATA[<div class="container">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Website information</p><h1>Terms of <em>use.</em></h1>
+      <p class="legal-updated">Last reviewed: 17 November 2026</p>
+      <h2>Informational content</h2><p>This website provides general information about the Green Hydrogen Innovations Centre. Project descriptions, technical pathways, dates, partnerships and proposed production figures may change as the project develops. Planning figures are not a guarantee of output, availability or performance.</p>
+      <h2>No commercial transactions</h2><p>The current site does not sell goods or services, accept payments, offer subscriptions or process bookings. Refund, cancellation and checkout terms therefore do not apply. If commercial services are introduced, publish their terms before accepting orders or payments.</p>
+      <h2>External links and contact</h2><p>Links to third-party websites, if published, are provided for convenience. Their content and terms are managed by their respective operators. GHIC project enquiry details will be published on this site when dedicated contact channels are confirmed.</p>
+      <h2>Content and permissions</h2><p>Do not reproduce project photography, logos or other material without confirming that you have permission to do so. Partner marks and project media may have separate usage conditions.</p>
+      <p class="editorial-note">This draft is not legal advice. The Archdiocese should review the final terms, applicable law, content ownership and website-hosting arrangements before publication.</p>
+    </div>]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1010</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>terms</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>10</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_meta_description]]></wp:meta_key><wp:meta_value><![CDATA[Terms of use for the Green Hydrogen Innovations Centre informational website.]]></wp:meta_value></wp:postmeta>
+
+</item>
+<item>
+<title>Technical-progress report published</title>
+<link>https://ghic.adnyeri.org/updates/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-milestone-technical-progress-report-published</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1020</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>technical-progress-report-published</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type>ghic_milestone</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_date]]></wp:meta_key><wp:meta_value><![CDATA[February–July 2026 · Report issued November 2026]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_summary]]></wp:meta_key><wp:meta_value><![CDATA[The project advanced to Technology Readiness Level 2 and Commercial Readiness Level 2. Detailed engineering design work covered solar PV, battery storage, the 220 kW AEM electrolyser, ammonia synthesis and medical oxygen systems. 50 trainers completed the second VET4HYDROGEN cohort.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_placement]]></wp:meta_key><wp:meta_value><![CDATA[updates]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>International collaboration takes shape</title>
+<link>https://ghic.adnyeri.org/updates/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-milestone-international-collaboration-takes-shape</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1021</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>international-collaboration-takes-shape</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type>ghic_milestone</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_date]]></wp:meta_key><wp:meta_value><![CDATA[Project development]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_summary]]></wp:meta_key><wp:meta_value><![CDATA[Development of the GHIC initiative and engagement with international technology and development partners.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_placement]]></wp:meta_key><wp:meta_value><![CDATA[both]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Project launch in Austria</title>
+<link>https://ghic.adnyeri.org/updates/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-milestone-project-launch-in-austria</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1022</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>project-launch-in-austria</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>3</wp:menu_order>
+<wp:post_type>ghic_milestone</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_date]]></wp:meta_key><wp:meta_value><![CDATA[February 2026]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_summary]]></wp:meta_key><wp:meta_value><![CDATA[The supplied project brief identifies February 2026 as the project launch period in Austria.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_placement]]></wp:meta_key><wp:meta_value><![CDATA[both]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Phase 1 implementation</title>
+<link>https://ghic.adnyeri.org/updates/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-milestone-phase-1-implementation</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1023</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>phase-1-implementation</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>4</wp:menu_order>
+<wp:post_type>ghic_milestone</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_date]]></wp:meta_key><wp:meta_value><![CDATA[March 2026 – October 2028]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_summary]]></wp:meta_key><wp:meta_value><![CDATA[Initial demonstration and implementation period under the A2D Facility programme.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_placement]]></wp:meta_key><wp:meta_value><![CDATA[both]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Groundbreaking at Nyeri Hill Farm</title>
+<link>https://ghic.adnyeri.org/updates/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-milestone-groundbreaking-at-nyeri-hill-farm</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1024</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>groundbreaking-at-nyeri-hill-farm</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>5</wp:menu_order>
+<wp:post_type>ghic_milestone</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_date]]></wp:meta_key><wp:meta_value><![CDATA[1 September 2026 · Held]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_summary]]></wp:meta_key><wp:meta_value><![CDATA[The groundbreaking ceremony was held at Nyeri Hill Farm in Mathari, Nyeri County.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_ghic_milestone_placement]]></wp:meta_key><wp:meta_value><![CDATA[both]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title>Groundbreaking Ceremony — Nyeri Hill Farm</title>
+<link>https://ghic.adnyeri.org/project-gallery/groundbreaking-nyeri-hill-farm/</link>
+<pubDate>Tue, 01 Sep 2026 06:30:00 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-gallery-groundbreaking-nyeri-hill-farm</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[A photo record of the GHIC groundbreaking ceremony held at Nyeri Hill Farm on 1 September 2026. Add verified event photographs and captions before publishing.]]></excerpt:encoded>
+<wp:post_id>1040</wp:post_id>
+<wp:post_date>2026-09-01 09:30:00</wp:post_date>
+<wp:post_date_gmt>2026-09-01 06:30:00</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>groundbreaking-nyeri-hill-farm</wp:post_name>
+<wp:status>draft</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type>ghic_gallery</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>GHIC Project Progress — 2026</title>
+<link>https://ghic.adnyeri.org/project-gallery/ghic-project-progress-2026/</link>
+<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">ghic-gallery-ghic-project-progress-2026</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[A photo record of confirmed GHIC project development and milestones during 2026. Add approved progress photographs, dates and captions before publishing.]]></excerpt:encoded>
+<wp:post_id>1041</wp:post_id>
+<wp:post_date>2026-12-08 13:28:53</wp:post_date>
+<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>ghic-project-progress-2026</wp:post_name>
+<wp:status>draft</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type>ghic_gallery</wp:post_type>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+</channel>
+</rss>

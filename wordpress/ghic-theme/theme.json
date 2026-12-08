@@ -1,0 +1,97 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.0/theme.json",
+  "version": 2,
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ],
+  "settings": {
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1180px"
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "forest",
+          "color": "#1e3b2a",
+          "name": "Forest green"
+        },
+        {
+          "slug": "green",
+          "color": "#456b4e",
+          "name": "GHIC green"
+        },
+        {
+          "slug": "fresh-green",
+          "color": "#08c932",
+          "name": "Fresh green"
+        },
+        {
+          "slug": "paper",
+          "color": "#f8faf6",
+          "name": "Warm white"
+        },
+        {
+          "slug": "surface",
+          "color": "#eff2ed",
+          "name": "Soft grey-green"
+        },
+        {
+          "slug": "ink",
+          "color": "#202821",
+          "name": "Ink"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Georgia, 'Times New Roman', serif",
+          "slug": "ghic-editorial",
+          "name": "GHIC Editorial"
+        },
+        {
+          "fontFamily": "'Segoe UI', Arial, sans-serif",
+          "slug": "ghic-sans",
+          "name": "GHIC Sans"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "text": "#202821",
+      "background": "#f8faf6"
+    },
+    "typography": {
+      "fontFamily": "'Segoe UI', Arial, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "1.7"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "Georgia, 'Times New Roman', serif",
+          "lineHeight": "1.2"
+        },
+        "color": {
+          "text": "#14271c"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "#315a3d"
+        }
+      }
+    }
+  }
+}

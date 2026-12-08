@@ -1,0 +1,22 @@
+GHIC illustrative placeholder image sources
+
+These are illustrative stock images only. They are not photographs of GHIC,
+Nyeri Hill Farm, GHIC equipment, GHIC staff, or GHIC events. Visible page copy
+labels each image accordingly. Replace with approved GHIC photographs when
+available.
+
+solar-panels-placeholder.jpg
+  Original: "Solar Panel Farm" by TheUltimateGrass
+  Source: https://commons.wikimedia.org/w/index.php?curid=168866378
+  License: CC0 1.0 Universal
+
+agriculture-placeholder.jpg
+  Original: USDAgov, photo 20130920-OC-LSC-0863
+  Source: https://www.flickr.com/photos/usdagov/10583388365/
+  Image: https://live.staticflickr.com/2840/10583388365_abf6272f61_b.jpg
+  License: Public Domain Mark 1.0
+
+medical-oxygen-placeholder.jpg
+  Original: "Pin index medical oxygen cylinder valve P8160080" by Peter Southwood
+  Source: https://commons.wikimedia.org/w/index.php?curid=50730762
+  License: CC0 1.0 Universal
