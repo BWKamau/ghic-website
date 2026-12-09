@@ -57,6 +57,7 @@ function extractMain(html, filename) {
   return content
     .replace(/src="assets\/images\/project\/ghic-landing-banner\.webp"/g, 'src="wp-content/themes/ghic-theme/assets/images/project/ghic-landing-banner.webp"')
     .replace(/src="assets\/images\/project\/ghic-process-map\.webp"/g, 'src="wp-content/themes/ghic-theme/assets/images/project/ghic-process-map.webp"')
+    .replace(/src="assets\/video\/([^"]+)"/g, 'src="wp-content/themes/ghic-theme/assets/video/$1"')
     .replace(/(src|href)="assets\//g, '$1="/wp-content/themes/ghic-theme/assets/')
     .replace(/href="index\.html"/g, 'href="/"')
     .replace(/href="([a-z0-9-]+)\.html(?=("|#))/gi, (_match, slug) => `href="/${slug === "index" ? "" : `${slug}/`}`)

@@ -9,7 +9,7 @@
 <title>Green Hydrogen Innovations Centre</title>
 <link>https://ghic.adnyeri.org</link>
 <description>Driving sustainable agriculture, clean energy and healthcare through green hydrogen innovation.</description>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <language>en-KE</language>
 <wp:wxr_version>1.2</wp:wxr_version>
 <wp:base_site_url>https://ghic.adnyeri.org</wp:base_site_url>
@@ -17,7 +17,7 @@
 <item>
 <title>GHIC | Green Hydrogen Innovations Centre</title>
 <link>https://ghic.adnyeri.org/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-home</guid>
 <description></description>
@@ -108,20 +108,21 @@
           <div class="home-video-copy">
             <p class="section-label"><span>06</span> GHIC on film</p>
             <h2 id="home-video-title">The project, <em>in motion.</em></h2>
-            <p>A dedicated space for an approved introduction, project walkthrough, or event film when one is ready to share.</p>
+            <p>Watch an introduction to the GHIC project and its vision for clean energy, agriculture and healthcare.</p>
           </div>
-          <div class="home-video-preview" role="img" aria-label="Video placeholder. No project video has been published here yet.">
-            <span class="home-video-play" aria-hidden="true"><span></span></span>
-            <span class="home-video-label">GHIC PROJECT VIDEO</span>
-            <small>An approved video will appear here when available.</small>
+          <div class="home-video-preview home-video-is-live">
+            <video controls preload="metadata" aria-label="GHIC project introduction">
+              <source src="wp-content/themes/ghic-theme/assets/video/GHIC INTRODUCTION.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
           </div>
         </div>
       </section>
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1000</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>ghic-home</wp:post_name>
@@ -136,7 +137,7 @@
 <item>
 <title>About GHIC | Green Hydrogen Innovations Centre</title>
 <link>https://ghic.adnyeri.org/about/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-about</guid>
 <description></description>
@@ -249,8 +250,8 @@
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1001</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>about</wp:post_name>
@@ -265,7 +266,7 @@
 <item>
 <title>Our Technology | GHIC</title>
 <link>https://ghic.adnyeri.org/technology/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-technology</guid>
 <description></description>
@@ -285,19 +286,35 @@
       
       <section class="editorial-band"><div class="container editorial-grid"><div class="image-placeholder image-placeholder-wide image-placeholder-contain" role="img" aria-label="Placeholder for an approved GHIC process diagram"><span>PROCESS DIAGRAM</span><small>Replace with an approved technical diagram or facility photograph</small></div><div><p class="eyebrow"><span class="eyebrow-line"></span> AEM electrolysis</p><h2>Turning water and electricity into <em>hydrogen.</em></h2><p>In electrolysis, electrical energy is used to separate water into hydrogen and oxygen. When the electricity comes from renewable sources, the hydrogen-production pathway can be described as green, subject to the project’s energy supply and technical accounting.</p><p>GHIC’s specific system design, capacity, operating profile and integration with renewable power should be described only after confirmation by the project’s technical team.</p></div></div></section>
 
-      
-      <section class="section-pad"><div class="container article-grid"><aside class="article-index"><span>02</span><strong>Potential applications</strong></aside><div class="article-content"><p class="eyebrow"><span class="eyebrow-line"></span> Green ammonia</p><h2>A potential pathway to <em>agricultural fertilizer.</em></h2><p class="body-large">Green hydrogen can be used as an input to ammonia synthesis. GHIC is exploring green ammonia-based fertilizer as an application linked to local agriculture.</p><p>Process design, nitrogen sourcing, fertilizer formulation, safety requirements and final product specifications need to be established through engineering and approvals. Project capacities are indicative until confirmed.</p><a class="text-link text-link-green" href="/impact/">See the agricultural context ↗</a></div></div></section>
+      <section class="section-pad technology-video" aria-labelledby="green-hydrogen-video-title">
+        <div class="container technology-video-layout">
+          <div>
+            <p class="section-label"><span>02</span> Green hydrogen explained</p>
+            <h2 id="green-hydrogen-video-title">A simple introduction to <em>green hydrogen.</em></h2>
+            <p>Watch this short explanation of green hydrogen and why it matters for cleaner energy systems.</p>
+          </div>
+          <div class="technology-video-player">
+            <video controls preload="metadata" aria-label="Introduction to green hydrogen">
+              <source src="wp-content/themes/ghic-theme/assets/video/pt-mbr-global-introduction-1080-ytshorts.savetube.me.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+          </div>
+        </div>
+      </section>
 
       
-      <section class="editorial-band"><div class="container split-layout"><div><p class="section-label"><span>03</span> Oxygen recovery</p><p class="eyebrow"><span class="eyebrow-line"></span> Healthcare application</p><h2>Oxygen as a co-product, with <em>quality at the centre.</em></h2></div><div class="section-copy"><p>Electrolysis produces oxygen alongside hydrogen. The project is exploring whether recovered oxygen can be purified for intended medical applications.</p><p>Oxygen from an electrolyser is not automatically medical grade. Any supply for healthcare requires suitable purification, monitoring, quality assurance, approvals and reliable distribution.</p><a class="text-link text-link-green" href="/impact/">Learn about intended benefits ↗</a></div></div></section>
+      <section class="section-pad"><div class="container article-grid"><aside class="article-index"><span>03</span><strong>Potential applications</strong></aside><div class="article-content"><p class="eyebrow"><span class="eyebrow-line"></span> Green ammonia</p><h2>A potential pathway to <em>agricultural fertilizer.</em></h2><p class="body-large">Green hydrogen can be used as an input to ammonia synthesis. GHIC is exploring green ammonia-based fertilizer as an application linked to local agriculture.</p><p>Process design, nitrogen sourcing, fertilizer formulation, safety requirements and final product specifications need to be established through engineering and approvals. Project capacities are indicative until confirmed.</p><a class="text-link text-link-green" href="/impact/">See the agricultural context ↗</a></div></div></section>
+
+      
+      <section class="editorial-band"><div class="container split-layout"><div><p class="section-label"><span>04</span> Oxygen recovery</p><p class="eyebrow"><span class="eyebrow-line"></span> Healthcare application</p><h2>Oxygen as a co-product, with <em>quality at the centre.</em></h2></div><div class="section-copy"><p>Electrolysis produces oxygen alongside hydrogen. The project is exploring whether recovered oxygen can be purified for intended medical applications.</p><p>Oxygen from an electrolyser is not automatically medical grade. Any supply for healthcare requires suitable purification, monitoring, quality assurance, approvals and reliable distribution.</p><a class="text-link text-link-green" href="/impact/">Learn about intended benefits ↗</a></div></div></section>
 
       
       <section class="section-pad"><div class="container callout-row"><div><p class="eyebrow"><span class="eyebrow-line"></span> Technical development</p><h2>Engineering details will be shared as they are <em>confirmed.</em></h2></div><div><p>Facility specifications and production pathways are under development.</p><a class="text-link text-link-green" href="/contact/">Contact the Archdiocese ↗</a></div></div></section>
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1002</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>technology</wp:post_name>
@@ -312,7 +329,7 @@
 <item>
 <title>Our Impact | GHIC</title>
 <link>https://ghic.adnyeri.org/impact/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-impact</guid>
 <description></description>
@@ -323,9 +340,9 @@
       
       <section class="section-pad"><div class="container"><div class="section-heading-simple"><p class="section-label"><span>01</span> Areas of focus</p><h2>Benefits we are working <em>towards.</em></h2><p class="section-lede">The project is under development. The themes below describe intended applications, not independently measured results.</p></div>
         <div class="impact-page-grid">
-          <article class="impact-page-card"><span>01 / AGRICULTURE</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of an agricultural crop field; not GHIC or Nyeri Hill Farm"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/agriculture-placeholder.jpg" alt="" loading="lazy" decoding="async"><span>AGRICULTURE PHOTO</span><small>Illustrative stock image · not GHIC or Nyeri Hill Farm</small></div><h2>Agriculture</h2><p>GHIC is exploring green ammonia-based fertilizer as a potential locally relevant input for farming and more resilient food systems.</p><p>Final fertilizer products, production quantities, affordability and agronomic performance require technical development and field evaluation.</p></article>
-          <article class="impact-page-card"><span>02 / HEALTHCARE</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of a medical oxygen cylinder valve; not GHIC equipment"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/Hospitall.jpg" alt="" loading="lazy" decoding="async"><span>HEALTHCARE PHOTO</span><small>Illustrative cylinder-valve detail · not GHIC equipment or medical-grade oxygen</small></div><h2>Healthcare</h2><p>The project aims to explore recovery and purification of oxygen generated during electrolysis for intended medical use.</p><p>Any healthcare supply depends on medical-grade quality assurance, regulatory approval, safe storage and reliable distribution.</p></article>
-          <article class="impact-page-card"><span>03 / ENVIRONMENT</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of a solar panel farm; not GHIC equipment or the project site"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/solar-panels-placeholder.jpg" alt="" loading="lazy" decoding="async"><span>ENVIRONMENT PHOTO</span><small>Illustrative stock image · not GHIC equipment or site photography</small></div><h2>Environment</h2><p>GHIC links its ambitions to renewable energy and lower-carbon production pathways, in support of environmental stewardship.</p><p>Environmental benefits should be quantified against an agreed baseline and project-specific evidence as the design develops.</p></article>
+          <article class="impact-page-card"><span>01 / AGRICULTURE</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of an agricultural crop field; not GHIC or Nyeri Hill Farm"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/agriculture-placeholder.jpg" alt="" loading="lazy" decoding="async"><span>AGRICULTURE PHOTO</span></div><h2>Agriculture</h2><p>GHIC is exploring green ammonia-based fertilizer as a potential locally relevant input for farming and more resilient food systems.</p><p>Final fertilizer products, production quantities, affordability and agronomic performance require technical development and field evaluation.</p></article>
+          <article class="impact-page-card"><span>02 / HEALTHCARE</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of a medical oxygen cylinder valve; not GHIC equipment"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/Hospitall.jpg" alt="" loading="lazy" decoding="async"><span>HEALTHCARE PHOTO</span></div><h2>Healthcare</h2><p>The project aims to explore recovery and purification of oxygen generated during electrolysis for intended medical use.</p><p>Any healthcare supply depends on medical-grade quality assurance, regulatory approval, safe storage and reliable distribution.</p></article>
+          <article class="impact-page-card"><span>03 / ENVIRONMENT</span><div class="image-placeholder image-placeholder-photo" role="img" aria-label="Illustrative stock photo of a solar panel farm; not GHIC equipment or the project site"><img class="placeholder-preview" src="/wp-content/themes/ghic-theme/assets/images/placeholders/solar-panels-placeholder.jpg" alt="" loading="lazy" decoding="async"><span>ENVIRONMENT PHOTO</span></div><h2>Environment</h2><p>GHIC links its ambitions to renewable energy and lower-carbon production pathways, in support of environmental stewardship.</p><p>Environmental benefits should be quantified against an agreed baseline and project-specific evidence as the design develops.</p></article>
         </div>
       </div></section>
 
@@ -340,8 +357,8 @@
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1003</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>impact</wp:post_name>
@@ -356,7 +373,7 @@
 <item>
 <title>Partners &amp; Supporters | GHIC</title>
 <link>https://ghic.adnyeri.org/partners/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-partners</guid>
 <description></description>
@@ -389,8 +406,8 @@
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1004</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>partners</wp:post_name>
@@ -405,7 +422,7 @@
 <item>
 <title>News &amp; Updates | GHIC</title>
 <link>https://ghic.adnyeri.org/updates/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-updates</guid>
 <description></description>
@@ -426,8 +443,8 @@
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1005</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>updates</wp:post_name>
@@ -442,7 +459,7 @@
 <item>
 <title>Gallery | GHIC</title>
 <link>https://ghic.adnyeri.org/gallery/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-gallery</guid>
 <description></description>
@@ -453,8 +470,8 @@
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1006</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>gallery</wp:post_name>
@@ -469,7 +486,7 @@
 <item>
 <title>Contact | GHIC</title>
 <link>https://ghic.adnyeri.org/contact/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-contact</guid>
 <description></description>
@@ -509,8 +526,8 @@
     ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1007</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>contact</wp:post_name>
@@ -525,13 +542,13 @@
 <item>
 <title>Privacy Notice | GHIC</title>
 <link>https://ghic.adnyeri.org/privacy/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-privacy</guid>
 <description></description>
 <content:encoded><![CDATA[<div class="container">
       <p class="eyebrow"><span class="eyebrow-line"></span> Website information</p><h1>Privacy <em>notice.</em></h1>
-      <p class="legal-updated">Last reviewed: 17 November 2026</p>
+      <p class="legal-updated">Last reviewed: 9 December 2026</p>
       <h2>About this site</h2><p>This website introduces the Green Hydrogen Innovations Centre (GHIC), an initiative of the Archdiocese of Nyeri. It has no visitor accounts, newsletter subscriptions or payments. The contact form asks for your name, email address, optional organisation, enquiry topic and message so GHIC can respond.</p>
       <h2>Contact enquiries</h2><p>Once configured, a successfully submitted contact form emails your details and message to the GHIC contact address set by the site administrator; the form content is not saved in the website database. A hashed identifier and recent submission time may be stored in a temporary server-side file to limit repeated automated submissions; the hosting provider controls its cleanup. The email may remain in the recipient’s mailbox according to GHIC’s own retention practices. Do not include sensitive personal information in your message.</p>
       <h2>Information handled when you visit</h2><p>The site does not include analytics, advertising pixels or tracking scripts. As with most websites, the hosting provider may process technical request information such as IP address, browser details and requested page in server security or error logs. Ask the hosting provider or Archdiocese for details about its logging, retention and access practices before launch.</p>
@@ -541,8 +558,8 @@
     </div>]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1008</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>privacy</wp:post_name>
@@ -557,7 +574,7 @@
 <item>
 <title>Cookie Notice | GHIC</title>
 <link>https://ghic.adnyeri.org/cookies/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-cookies</guid>
 <description></description>
@@ -571,8 +588,8 @@
     </div>]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1009</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>cookies</wp:post_name>
@@ -587,7 +604,7 @@
 <item>
 <title>Terms of Use | GHIC</title>
 <link>https://ghic.adnyeri.org/terms/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-static-page-terms</guid>
 <description></description>
@@ -602,8 +619,8 @@
     </div>]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1010</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>terms</wp:post_name>
@@ -618,15 +635,15 @@
 <item>
 <title>Technical-progress report published</title>
 <link>https://ghic.adnyeri.org/updates/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-milestone-technical-progress-report-published</guid>
 <description></description>
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1020</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>technical-progress-report-published</wp:post_name>
@@ -642,15 +659,15 @@
 <item>
 <title>International collaboration takes shape</title>
 <link>https://ghic.adnyeri.org/updates/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-milestone-international-collaboration-takes-shape</guid>
 <description></description>
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1021</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>international-collaboration-takes-shape</wp:post_name>
@@ -666,15 +683,15 @@
 <item>
 <title>Project launch in Austria</title>
 <link>https://ghic.adnyeri.org/updates/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-milestone-project-launch-in-austria</guid>
 <description></description>
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1022</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>project-launch-in-austria</wp:post_name>
@@ -690,15 +707,15 @@
 <item>
 <title>Phase 1 implementation</title>
 <link>https://ghic.adnyeri.org/updates/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-milestone-phase-1-implementation</guid>
 <description></description>
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1023</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>phase-1-implementation</wp:post_name>
@@ -714,15 +731,15 @@
 <item>
 <title>Groundbreaking at Nyeri Hill Farm</title>
 <link>https://ghic.adnyeri.org/updates/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-milestone-groundbreaking-at-nyeri-hill-farm</guid>
 <description></description>
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>1024</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>groundbreaking-at-nyeri-hill-farm</wp:post_name>
@@ -759,15 +776,15 @@
 <item>
 <title>GHIC Project Progress — 2026</title>
 <link>https://ghic.adnyeri.org/project-gallery/ghic-project-progress-2026/</link>
-<pubDate>2026-12-08 13:28:53 GMT</pubDate>
+<pubDate>2026-12-09 20:27:11 GMT</pubDate>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <guid isPermaLink="false">ghic-gallery-ghic-project-progress-2026</guid>
 <description></description>
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[A photo record of confirmed GHIC project development and milestones during 2026. Add approved progress photographs, dates and captions before publishing.]]></excerpt:encoded>
 <wp:post_id>1041</wp:post_id>
-<wp:post_date>2026-12-08 13:28:53</wp:post_date>
-<wp:post_date_gmt>2026-12-08 13:28:53</wp:post_date_gmt>
+<wp:post_date>2026-12-09 20:27:11</wp:post_date>
+<wp:post_date_gmt>2026-12-09 20:27:11</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name>ghic-project-progress-2026</wp:post_name>
