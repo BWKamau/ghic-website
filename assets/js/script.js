@@ -62,6 +62,31 @@ if (contactTopic) {
   });
 }
 
+const photoViewer = document.querySelector(".ghic-photo-viewer");
+if (photoViewer instanceof HTMLDialogElement) {
+  const viewerImage = photoViewer.querySelector(".ghic-photo-viewer-image");
+  const closeViewer = photoViewer.querySelector(".ghic-photo-viewer-close");
+
+  if (viewerImage instanceof HTMLImageElement && closeViewer) {
+    document.querySelectorAll(".ghic-photo-view-trigger").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const image = trigger.querySelector("img");
+        if (!image) return;
+        viewerImage.src = image.currentSrc || image.src;
+        photoViewer.showModal();
+      });
+    });
+
+    closeViewer.addEventListener("click", () => photoViewer.close());
+    photoViewer.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") photoViewer.close();
+    });
+    photoViewer.addEventListener("click", (event) => {
+      if (event.target === photoViewer) photoViewer.close();
+    });
+  }
+}
+
 // Reveal sections and key cards gently while leaving all content visible without motion support.
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if ("IntersectionObserver" in window && !reduceMotion) {
